@@ -6,6 +6,8 @@ The Lenovo HA-200 dock is a great little speaker, but it won't pair with a norma
 ## The solution
 The dock only needs **one** Bluetooth command, sent **one time**. After that it behaves like any normal Bluetooth speaker: hold its Bluetooth button and pair whatever you want. No root, no flashing, no Amazon account.
 
+**Download & source:** APK, full source, and build steps are on GitHub (MIT, open): https://github.com/Pat227-spc/dockunlock  — APK is under **Releases**.
+
 The easy way is a small Android app (DockUnlock) that sends that command and starts pairing. For tinkerers, the one-time unlock could also be done from a web browser (Web Bluetooth) or on an iPhone (nRF Connect) — see the technical section below.
 
 ## How to do it
