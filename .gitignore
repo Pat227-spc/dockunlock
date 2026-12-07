@@ -1,0 +1,29 @@
+# Signing secrets: never commit
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pem
+.storepass
+.pubpass
+
+*.idsig
+
+# Local build outputs / intermediates
+build/
+build-out/
+buildwork/
+out/
+*.apk.idsig
+app/local.properties
+
+# Internal device-test captures (contain real device addresses)
+device-test/
+screens/
+installed-check/
+*-ui.xml
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
